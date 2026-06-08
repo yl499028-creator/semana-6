@@ -1,0 +1,10 @@
+
+Es importante que las plataformas tecnológicas puedan recibir información de manera estructurada porque
+esto facilita el procesamiento de los datos. Cuando los ciudadanos envían reportes organizados,
+las entidades pueden analizarlos más rápidamente y dar una respuesta adecuada. Además,
+se reduce la posibilidad de errores en la información recibida. 
+El uso de formatos como JSON permite que diferentes sistemas compartan datos de forma eficiente. 
+También mejora la transparencia y la comunicación entre la comunidad y las instituciones. 
+Gracias a ello, los problemas pueden identificarse y resolverse con mayor rapidez.
+Esto fortalece la participación ciudadana y contribuye al desarrollo de soluciones
+para las necesidades de la comunidad. 
